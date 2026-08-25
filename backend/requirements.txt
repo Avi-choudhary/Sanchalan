@@ -1,5 +1,0 @@
-# Project dependencies
-fastapi
-uvicorn
-pydantic
-# Teammates can add ml/gis dependencies like pandas, scikit-learn, etc.
