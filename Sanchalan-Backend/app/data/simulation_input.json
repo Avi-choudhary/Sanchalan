@@ -1,0 +1,109 @@
+{
+  "event": {
+    "registered_count": 10000,
+    "vip_weight": 1.0,
+    "event_category": "festival",
+    "day_of_week": 6,
+    "weather_score": 0.9,
+    "event_duration_hours": 4,
+    "arrival_window_minutes": 60
+  },
+  "gis": {
+    "zones": [
+      {
+        "zone_id": "Z001",
+        "name": "Anugoonj Main Event Ground",
+        "area_m2": 8208.06,
+        "weight": 0.35,
+        "zone_type": "VENUE_GROUND",
+        "max_capacity": 16416,
+        "current_occupancy": 1200
+      },
+      {
+        "zone_id": "Z002",
+        "name": "Old Convocation Ground",
+        "area_m2": 3902.13,
+        "weight": 0.15,
+        "zone_type": "VENUE_GROUND",
+        "max_capacity": 7804,
+        "current_occupancy": 650
+      },
+      {
+        "zone_id": "Z003",
+        "name": "Campus Amphitheatre",
+        "area_m2": 1586.52,
+        "weight": 0.1,
+        "zone_type": "SEATING",
+        "max_capacity": 2380,
+        "current_occupancy": 320
+      },
+      {
+        "zone_id": "Z004",
+        "name": "New Auditorium & Open Theater",
+        "area_m2": 2337.8,
+        "weight": 0.1,
+        "zone_type": "AUDITORIUM",
+        "max_capacity": 3507,
+        "current_occupancy": 450
+      },
+      {
+        "zone_id": "Z005",
+        "name": "Main Auditorium",
+        "area_m2": 2603.94,
+        "weight": 0.1,
+        "zone_type": "AUDITORIUM",
+        "max_capacity": 3906,
+        "current_occupancy": 500
+      },
+      {
+        "zone_id": "Z006",
+        "name": "USICT Seminar & Hackathon Hall",
+        "area_m2": 1586.53,
+        "weight": 0.05,
+        "zone_type": "AUDITORIUM",
+        "max_capacity": 2380,
+        "current_occupancy": 210
+      },
+      {
+        "zone_id": "Z007",
+        "name": "Main Food Plaza & Canteen",
+        "area_m2": 2083.15,
+        "weight": 0.1,
+        "zone_type": "FOOD_PLAZA",
+        "max_capacity": 2083,
+        "current_occupancy": 480
+      },
+      {
+        "zone_id": "Z008",
+        "name": "Students Sitting Zone",
+        "area_m2": 1173.68,
+        "weight": 0.03,
+        "zone_type": "SEATING",
+        "max_capacity": 822,
+        "current_occupancy": 150
+      },
+      {
+        "zone_id": "Z009",
+        "name": "Block A Park & Garden",
+        "area_m2": 2083.12,
+        "weight": 0.02,
+        "zone_type": "SEATING",
+        "max_capacity": 1458,
+        "current_occupancy": 110
+      }
+    ],
+    "gates": [
+      {
+        "gate_id": "G1",
+        "width_m": 3,
+        "is_active": true
+      },
+      {
+        "gate_id": "G2",
+        "width_m": 2,
+        "is_active": true
+      }
+    ],
+    "corridors": []
+  }
+}

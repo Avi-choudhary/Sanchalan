@@ -1,0 +1,607 @@
+{
+  "type": "FeatureCollection",
+  "name": "zone_polygons",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "Z001",
+        "zone_name": "Anugoonj Main Event Ground",
+        "zone_type": "event_ground"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.017607,
+              28.593513
+            ],
+            [
+              77.018325,
+              28.593513
+            ],
+            [
+              77.018325,
+              28.594323
+            ],
+            [
+              77.017607,
+              28.594323
+            ],
+            [
+              77.017607,
+              28.593513
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "Z002",
+        "zone_name": "Old Convocation Ground",
+        "zone_type": "event_ground"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.020747,
+              28.59519
+            ],
+            [
+              77.021259,
+              28.59519
+            ],
+            [
+              77.021259,
+              28.59573
+            ],
+            [
+              77.020747,
+              28.59573
+            ],
+            [
+              77.020747,
+              28.59519
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "Z003",
+        "zone_name": "Campus Amphitheatre",
+        "zone_type": "venue"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.020578,
+              28.594004
+            ],
+            [
+              77.020936,
+              28.594004
+            ],
+            [
+              77.020936,
+              28.594318
+            ],
+            [
+              77.020578,
+              28.594318
+            ],
+            [
+              77.020578,
+              28.594004
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "Z004",
+        "zone_name": "New Auditorium & Open Theater",
+        "zone_type": "venue"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.018652,
+              28.596307
+            ],
+            [
+              77.019062,
+              28.596307
+            ],
+            [
+              77.019062,
+              28.596711
+            ],
+            [
+              77.018652,
+              28.596711
+            ],
+            [
+              77.018652,
+              28.596307
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "Z005",
+        "zone_name": "Main Auditorium",
+        "zone_type": "venue"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.014489,
+              28.594504
+            ],
+            [
+              77.014899,
+              28.594504
+            ],
+            [
+              77.014899,
+              28.594954
+            ],
+            [
+              77.014489,
+              28.594954
+            ],
+            [
+              77.014489,
+              28.594504
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "Z006",
+        "zone_name": "USICT Seminar & Hackathon Hall",
+        "zone_type": "venue"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.019912,
+              28.595127
+            ],
+            [
+              77.02027,
+              28.595127
+            ],
+            [
+              77.02027,
+              28.595441
+            ],
+            [
+              77.019912,
+              28.595441
+            ],
+            [
+              77.019912,
+              28.595127
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "Z007",
+        "zone_name": "Main Food Plaza & Canteen",
+        "zone_type": "food_area"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.018104,
+              28.594612
+            ],
+            [
+              77.018514,
+              28.594612
+            ],
+            [
+              77.018514,
+              28.594972
+            ],
+            [
+              77.018104,
+              28.594972
+            ],
+            [
+              77.018104,
+              28.594612
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "Z008",
+        "zone_name": "Students Sitting Zone",
+        "zone_type": "seating"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.018104,
+              28.595161
+            ],
+            [
+              77.018412,
+              28.595161
+            ],
+            [
+              77.018412,
+              28.595431
+            ],
+            [
+              77.018104,
+              28.595431
+            ],
+            [
+              77.018104,
+              28.595161
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "Z009",
+        "zone_name": "Block A Park & Garden",
+        "zone_type": "seating"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.020459,
+              28.593135
+            ],
+            [
+              77.020869,
+              28.593135
+            ],
+            [
+              77.020869,
+              28.593495
+            ],
+            [
+              77.020459,
+              28.593495
+            ],
+            [
+              77.020459,
+              28.593135
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "P001",
+        "zone_name": "D Block Parking",
+        "zone_type": "parking"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.018934,
+              28.595679
+            ],
+            [
+              77.019242,
+              28.595679
+            ],
+            [
+              77.019242,
+              28.595993
+            ],
+            [
+              77.018934,
+              28.595993
+            ],
+            [
+              77.018934,
+              28.595679
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "P002",
+        "zone_name": "B Block Parking",
+        "zone_type": "parking"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.018989,
+              28.594132
+            ],
+            [
+              77.019245,
+              28.594132
+            ],
+            [
+              77.019245,
+              28.594402
+            ],
+            [
+              77.018989,
+              28.594402
+            ],
+            [
+              77.018989,
+              28.594132
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "P003",
+        "zone_name": "C Block Parking",
+        "zone_type": "parking"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.018594,
+              28.594307
+            ],
+            [
+              77.01885,
+              28.594307
+            ],
+            [
+              77.01885,
+              28.594577
+            ],
+            [
+              77.018594,
+              28.594577
+            ],
+            [
+              77.018594,
+              28.594307
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "P004",
+        "zone_name": "Block A Parking",
+        "zone_type": "parking"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.019749,
+              28.593702
+            ],
+            [
+              77.020005,
+              28.593702
+            ],
+            [
+              77.020005,
+              28.593972
+            ],
+            [
+              77.019749,
+              28.593972
+            ],
+            [
+              77.019749,
+              28.593702
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "P005",
+        "zone_name": "Visitors Parking",
+        "zone_type": "parking"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.021472,
+              28.595131
+            ],
+            [
+              77.02183,
+              28.595131
+            ],
+            [
+              77.02183,
+              28.595491
+            ],
+            [
+              77.021472,
+              28.595491
+            ],
+            [
+              77.021472,
+              28.595131
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "P006",
+        "zone_name": "VVIP Parking",
+        "zone_type": "parking"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.021495,
+              28.595412
+            ],
+            [
+              77.021751,
+              28.595412
+            ],
+            [
+              77.021751,
+              28.595682
+            ],
+            [
+              77.021495,
+              28.595682
+            ],
+            [
+              77.021495,
+              28.595412
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "P007",
+        "zone_name": "Students Parking",
+        "zone_type": "parking"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.020191,
+              28.596106
+            ],
+            [
+              77.020549,
+              28.596106
+            ],
+            [
+              77.020549,
+              28.59651
+            ],
+            [
+              77.020191,
+              28.59651
+            ],
+            [
+              77.020191,
+              28.596106
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "zone_id": "P008",
+        "zone_name": "Motorcycle Parking",
+        "zone_type": "parking"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.021582,
+              28.594341
+            ],
+            [
+              77.021786,
+              28.594341
+            ],
+            [
+              77.021786,
+              28.594655
+            ],
+            [
+              77.021582,
+              28.594655
+            ],
+            [
+              77.021582,
+              28.594341
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# Web Framework & Server
+fastapi>=0.110.0
+uvicorn[standard]>=0.28.0
+pydantic>=2.6.0
+python-multipart>=0.0.9
+
+# Environment & Config
+python-dotenv>=1.0.1
+
+# HTTP & Network Requests
+requests>=2.31.0
+
+# Database & GIS (Optional / Production)
+SQLAlchemy>=2.0.28
+psycopg2-binary>=2.9.9
+
+# Scientific & Spatial Processing (Optional)
+numpy>=1.26.0
+pandas>=2.2.0
+geopandas>=0.14.0
+shapely>=2.0.0
